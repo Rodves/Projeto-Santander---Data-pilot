@@ -21,3 +21,7 @@ Data_Pilot-Desafio Santander/
 ├── main.py
 └── pyproject.toml
 <br>
+# Inicialização localmente:
+cd "c:\Users\rodri\OneDrive\Área de Trabalho\GitHub\Projetos-Pessoais-main\Data_Pilot-Desafio Santander"
+.\venv\Scripts\Activate.ps1
+streamlit run main.py
